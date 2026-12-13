@@ -1,51 +1,52 @@
-
-    <!DOCTYPE html>
-    <html>
-    <head>
-    	<title>Leaflet debug page</title>
-
-    	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.0-beta.2/leaflet.css" />
-    	<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.0.0-beta.2/leaflet.js"></script>
-    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-    	<link rel="stylesheet" href="leaflet_dist/screen.css" />
-
-    	<link rel="stylesheet" href="leaflet_dist/MarkerCluster.css" />
-    	<link rel="stylesheet" href="leaflet_dist/MarkerCluster.Default.css" />
-    	<script src="leaflet_dist/leaflet.markercluster-src.js"></script>
-    	<script src="org-locations.js"></script>
-
-    </head>
-    <body>
-
-    	<div id="map"></div>
-    	<span>Mouse over a cluster to see the bounds of its children and click a cluster to zoom to those bounds</span>
-    	<script type="text/javascript">
-    		var tiles = L.tileLayer('http://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-              maxZoom: 18,
-              attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012'
-                    }),
-		latlng = L.latLng(0, 0);
-                var SouthWest = L.latLng(5.499550, -167.276413),
-                    NorthEast = L.latLng(83.162102, -52.233040),
-                    bounds = L.latLngBounds(SouthWest, NorthEast);
-    		var map = L.map('map', {center: latlng, 
-                                        maxBounds: bounds,
-                                        zoom: 0.95,
-                                        layers: [tiles]});
-    		var markers = L.markerClusterGroup({
-    			showCoverageOnHover: false,
-    			maxClusterRadius: 80
-    			});
-    		for (var i = 0; i < addressPoints.length; i++) {
-    			var a = addressPoints[i];
-    			var title = a[0];
-    			var marker = L.marker(new L.LatLng(a[1], a[2]), { title: title });
-    			marker.bindPopup(title);
-    			markers.addLayer(marker);
-    		}
-    		map.addLayer(markers);
-    		map.zoomIn();
-    	</script>
-    </body>
-    </html>
-    
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMI Footprints | ASA Statistics in Imaging Section</title>
+  <link rel="stylesheet" href="map.css">
+  <script defer src="org-locations.js"></script>
+  <script defer src="map.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="wrap"><a href="../">ASA <span>Statistics in Imaging Section</span></a>
+      <a href="../events_smi/">← SMI Meetings</a></div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div><h1>SMI Footprints</h1>
+        <p>Explore the host cities of the Statistical Methods in Imaging conference.</p></div>
+      <div class="legend"><span>Past host</span><span>Upcoming</span></div>
+    </div>
+    <div class="atlas">
+      <div class="viewport">
+        <svg id="map" viewBox="0 0 1100 570" tabindex="0" aria-label="North America conference map. Use arrow keys to pan and plus or minus to zoom." xmlns="http://www.w3.org/2000/svg">
+          <image href="north-america.svg" x="-650" y="-820" width="2050" height="2120"/>
+          <g class="regions" aria-hidden="true">
+            <text x="520" y="33">CANADA</text>
+            <text x="479" y="332">UNITED STATES</text>
+            <text x="357" y="527">MEXICO</text>
+          </g>
+          <g id="markers"></g>
+        </svg>
+        <div class="tools">
+          <button id="plus" aria-label="Zoom in" title="Zoom in">+</button>
+          <button id="minus" aria-label="Zoom out" title="Zoom out">−</button>
+          <button id="reset" title="Fit host cities" aria-label="Fit host cities">⌖</button>
+        </div>
+        <button id="overview">North America</button>
+        <a class="credit" href="https://www.naturalearthdata.com/">Map data · Natural Earth</a>
+      </div>
+      <noscript>Enable JavaScript for the interactive map or <a href="../events_smi/">browse all SMI meetings</a>.</noscript>
+      <div class="details">
+        <div aria-live="polite" aria-atomic="true">
+          <div id="edition"></div><h2 id="city"></h2><p id="host"></p>
+        </div>
+        <a id="visit" hidden>Conference website ↗</a>
+      </div>
+    </div>
+    <nav id="years" aria-label="Select a meeting year"></nav>
+  </main>
+</body>
+</html>

@@ -1,43 +1,25 @@
-var addressPoints = [
-  [
-    "SMI 2015, University of Michigan",
-    42.2808,
-    -83.7430
-  ],
-  [
-    "SMI 2016, University of Corolado",
-    40.0150,
-    -105.2705
-  ],
-  [
-    "SMI 2017, University of Pittsburgh",
-    40.4406,
-    -79.9959
-  ],
-  [
-    "SMI 2018, University of Pennsylvania",
-    39.9526,
-    -75.1652
-  ],
-  [
-    "SMI 2019, University of California Irvine",
-    33.6846,
-    -117.8265
-  ],
-  
-  [
-    "SMI 2021, Emory University",
-    33.7488, 
-    -84.3877
-  ],
-  [
-    "SMI 2022, Vanderbilt University",
-    36.1627,
-    -86.7816
-  ],
-   [
-    "SMI 2023, University of Minnesota",
-    44.9778, 
-    -93.2650
-  ],
+// Positions are projected coordinates on north-america.svg. Offsets place city labels in screen pixels.
+const hosts = [
+  {city:"College Park, MD", host:"University of Maryland", x:850.2, y:239.2, offset:[34,40],
+    meetings:[{year:2027, note:"June 2–4 · Upcoming", url:"https://waterism211.github.io/smi-2027/"}]},
+  {city:"Ann Arbor, MI", host:"University of Michigan", x:735, y:189.1, offset:[-16,-32],
+    meetings:[{year:2026, url:"https://asa-sii.github.io/website/ASA-SII-2026/"},{year:2015}]},
+  {city:"Houston, TX", host:"Rice University", x:561.3, y:460.8, offset:[-16,6],
+    meetings:[{year:2025, url:"https://statistics.rice.edu/events/2025-statistical-methods-imaging-conference"}]},
+  {city:"Indianapolis, IN", host:"Indiana University School of Medicine", x:704.1, y:245.3, offset:[-23,12],
+    meetings:[{year:2024, url:"https://medicine.iu.edu/biostatistics/news-events/statistical-methods-in-imaging-conference"}]},
+  {city:"Minneapolis, MN", host:"University of Minnesota", x:589.8, y:144.7, offset:[-16,0],
+    meetings:[{year:2023, url:"https://www.sph.umn.edu/events-calendar/statistical-methods-in-imaging-2023/"}]},
+  {city:"Nashville, TN", host:"Vanderbilt University", x:701.6, y:320.8, offset:[-16,0],
+    meetings:[{year:2022, url:"https://www.vumc.org/biostatistics/smi/"}]},
+  {city:"Atlanta, GA", host:"Emory University", x:746.9, y:366.3, offset:[16,0],
+    meetings:[{year:2021, note:"Virtual meeting · Host city", url:"https://scholarblogs.emory.edu/smi2021/"}]},
+  {city:"Irvine, CA", host:"University of California, Irvine", x:181.9, y:337.2, offset:[16,-4],
+    meetings:[{year:2019, url:"https://sites.uci.edu/smi2019/"}]},
+  {city:"Philadelphia, PA", host:"University of Pennsylvania", x:873.3, y:213.8, offset:[18,-14],
+    meetings:[{year:2018, url:"https://smi2018.netlify.app/"}]},
+  {city:"Pittsburgh, PA", host:"University of Pittsburgh", x:797.5, y:218.4, offset:[14,-67],
+    meetings:[{year:2017, url:"https://www.eventbrite.com/e/statistical-methods-in-imaging-conference-registration-29081426329/"}]},
+  {city:"Boulder, CO", host:"University of Colorado", x:405.3, y:241, offset:[16,0],
+    meetings:[{year:2016}]}
 ];
