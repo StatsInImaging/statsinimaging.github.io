@@ -6,3 +6,25 @@
 .si-news .si-news-list h2 { margin: 0 0 6px; font-size: 16px; line-height: 1.4; font-weight: 600; }
 .si-news-list h2 a, .si-news-list h2 a:visited { color: #101d30; }
 .si-news-list li > p:last-child { margin: 0; color: #566476; font-size: 14px; line-height: 1.65; }
+
+/* Article pages, including archived announcements. */
+.si-news-item { overflow-wrap: anywhere; }
+.si-news-body { display: flow-root; color: #566476; font-size: 14px; line-height: 1.75; }
+.si-news-body h2, .si-news-body h3, .si-news-body h4 {
+  margin: 22px 0 8px;
+  color: #263445;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.si-news-body h4 { font-size: 15px; }
+.si-news-body > :first-child { margin-top: 0; }
+.si-news-body > :last-child { margin-bottom: 0; }
+.si-news-body strong, .si-news-body b { color: #263445; }
+.si-news-body a { text-decoration: underline; text-underline-offset: 3px; }
+.si-news-body ul, .si-news-body ol { margin-left: 1.5em; }
+.si-news-body li + li { margin-top: 6px; }
+.si-news-body img { max-width: 100%; height: auto; }
+.si-news-body img[align="left"] { margin: 0 16px 8px 0; }
+.si-news-body figure { margin: 20px 0; }
+.si-news-body figcaption { margin-top: 6px; color: #566476; font-size: 13px; }

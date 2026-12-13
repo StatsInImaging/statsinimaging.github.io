@@ -1,27 +1,36 @@
 ---
 layout: default
 ---
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/news.css' | relative_url }}">
 
+<article class="post h-entry si-content-page" itemscope itemtype="https://schema.org/BlogPosting">
   <header class="post-header">
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-        {{ page.date | date: date_format }}
-      </time>
-      {%- if page.author -%}
-        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
-      {%- endif -%}</p>
   </header>
 
-  <div class="post-content e-content" itemprop="articleBody">
-    {{ content }}
+  <div class="post-content">
+    <div class="si-about-panel si-news-item">
+      {% assign category = page.categories | join: " / " %}
+      <p class="si-about-eyebrow">
+        {{ page.topic | default: category | default: "Section news" | escape }} ·
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%B %-d, %Y" }}</time>
+      </p>
+      {% if page.author %}
+      <p itemprop="author" itemscope itemtype="https://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author | escape }}</span></p>
+      {% endif %}
+      <div class="e-content si-news-body" itemprop="articleBody">
+        {% comment %}Older Markdown posts use level-one headings within the article. Keep their anchor IDs intact.{% endcomment %}
+        {{ content | replace: '<h1>', '<h2>' | replace: '<h1 ', '<h2 ' | replace: '</h1>', '</h2>' }}
+      </div>
+    </div>
+    <nav class="si-about-related" aria-label="Section news">
+      <a href="{{ '/news_announcements/' | relative_url }}">← All news and announcements</a>
+    </nav>
   </div>
 
-  {%- if site.disqus.shortname -%}
-    {%- include disqus_comments.html -%}
-  {%- endif -%}
-
+  {% if site.disqus.shortname %}
+    {% include disqus_comments.html %}
+  {% endif %}
   <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
 </article>
