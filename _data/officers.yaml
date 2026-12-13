@@ -5,6 +5,8 @@
   Positions: [Treasurer, Treasurer]
   affil: University of Michigan
   email: fdbowman@umich.edu
+  archive_affiliation: Emory University
+  archive_affiliation_source: https://www.publichealth.columbia.edu/news/dr-dubois-bowman-named-chair-mailman-school-department-biostatistics
 
 - Lastname: Caffo
   Firstname: Brian
@@ -12,6 +14,8 @@
   Positions: [Secretary, Secretary, Secretary]
   affil: Johns Hopkins University
   email: bcaffoweb@jhu.edu
+  archive_affiliation: Johns Hopkins University
+  archive_affiliation_source: https://publichealth.jhu.edu/faculty/1010/brian-s-caffo
 
 - Lastname: Chen
   Firstname: Shuo
@@ -19,6 +23,8 @@
   Positions: [Treasurer, Treasurer]
   affil: University of Maryland
   email: shuochen@som.umaryland.edu
+  archive_affiliation: University of Maryland
+  archive_affiliation_source: https://www.medschool.umaryland.edu/profiles/chen-shuo/
 
 - Lastname: Chervoneva
   Firstname: Inna
@@ -26,6 +32,8 @@
   Positions: [Secretary, Secretary]
   affil: Thomas Jefferson University
   email: Inna.Chervoneva@jefferson.edu
+  archive_affiliation: Thomas Jefferson University
+  archive_affiliation_source: https://profiles.jefferson.edu/display/33439
 
 - Lastname: Ciarleglio
   Firstname: Adam
@@ -33,6 +41,14 @@
   Positions: [Secretary, Secretary]
   affil: George Washington University
   email: aciarleglio@gwu.edu
+  archive_affiliation: Columbia University
+  archive_affiliation_source: https://www.publichealth.columbia.edu/people/our-faculty/faculty-awards/calderone-award/2017-2018
+  archive_affiliations_by_year:
+    '2018': Columbia University / George Washington University
+  archive_affiliation_note: Columbia documented in 2017-2018 awards; GW documented in the CMStatistics 2018 participant list. Both shown for the transition year.
+  archive_affiliation_sources:
+  - https://www.publichealth.columbia.edu/people/our-faculty/faculty-awards/calderone-award/2017-2018
+  - https://www.cmstatistics.org/CMStatistics2018/list_participants.php
 
 - Lastname: Crainiceanu
   Firstname: Ciprian
@@ -40,6 +56,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect, Past-Chair, Chair, Chair-Elect]
   affil: Johns Hopkins University
   email: ccraini1@jhu.edu
+  archive_affiliation: Johns Hopkins University
+  archive_affiliation_source: https://publichealth.jhu.edu/2025/faculty-spotlight-ciprian-crainiceanu-phd-ms
 
 - Lastname: Fiecas
   Firstname: Mark 
@@ -48,6 +66,8 @@
   affil: University of Minnesota
   email: mfiecas@umn.edu
   profile_url: https://experts.umn.edu/en/persons/mark-fiecas/
+  archive_affiliation: University of Minnesota
+  archive_affiliation_source: https://experts.umn.edu/en/persons/mark-fiecas/
 
 - Lastname: Gebregziabher
   Firstname: Mulugeta
@@ -55,6 +75,8 @@
   Positions: [Publications Officer, Publications Officer, Publications Officer]
   affil: MUSC
   email: gebregz@musc.edu
+  archive_affiliation: Medical University of South Carolina
+  archive_affiliation_source: https://people.musc.edu/~gebregz/personals/mulugeta_cv.pdf
 
 - Lastname: Ghosh Dastidar
   Firstname: Madhumita
@@ -62,6 +84,8 @@
   Positions: [Council of Sections Governing Board Vice Chair, Council of Sections Governing Board Vice Chair, Council of Sections Governing Board Vice Chair]
   affil: RAND Corporation
   email: bonnieg@rand.org
+  archive_affiliation: RAND Corporation
+  archive_affiliation_source: https://magazine.amstat.org/blog/2019/03/01/madhumita-bonnie-ghosh-dastidar/
 
 - Lastname: Guindani
   Firstname: Michele
@@ -70,6 +94,8 @@
   affil: University of California, Los Angeles
   email: mguindani@g.ucla.edu
   profile_url: https://ph.ucla.edu/about/faculty-staff-directory/michele-guindani
+  archive_affiliation: University of California, Los Angeles
+  archive_affiliation_source: https://ph.ucla.edu/about/faculty-staff-directory/michele-guindani
 
 - Lastname: Guo
   Firstname: Ying
@@ -77,6 +103,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect, Program Chair, Program Chair-Elect]
   affil: Emory University
   email: yguo2@emory.edu
+  archive_affiliation: Emory University
+  archive_affiliation_source: https://sph.emory.edu/profile/faculty/ying-guo
 
 - Lastname: Harezlak
   Firstname: Jaroslaw
@@ -84,6 +112,8 @@
   Positions: [Treasurer, Treasurer]
   affil: Indiana University
   email: harezlak@iu.edu
+  archive_affiliation: Indiana University
+  archive_affiliation_source: https://publichealth.indiana.edu/about/directory/Jaroslaw-Harezlak-harezlak.html
 
 - Lastname: Jiang
   Firstname: Bei
@@ -91,6 +121,8 @@
   Positions: [Secretary, Secretary]
   affil: University of Alberta
   email: bei1@ualberta.ca
+  archive_affiliation: University of Alberta
+  archive_affiliation_source: https://apps.ualberta.ca/directory/person/bei1
 
 - Lastname: Johnson
   Firstname: Timothy
@@ -98,6 +130,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: University of Michigan
   email: tdjtdj@umich.edu
+  archive_affiliation: University of Michigan
+  archive_affiliation_source: https://regents.umich.edu/files/meetings/04-11/2011-04-IV-1-7.pdf
 
 - Lastname: Kang
   Firstname: Jian
@@ -106,6 +140,11 @@
   affil: University of Michigan
   email: jiankang@umich.edu
   profile_url: https://sph.umich.edu/faculty-profiles/kang-jian.html
+  archive_affiliation: University of Michigan
+  archive_affiliation_source: https://regents.umich.edu/files/meetings/05-20/assets/reports/Kang%2C%20Jian.pdf
+  archive_affiliations_by_year:
+    '2015': Emory University / University of Michigan
+  archive_affiliation_note: Moved from Emory to Michigan in 2015; both shown for that year.
 
 - Lastname: Kong
   Firstname: Dehan
@@ -113,6 +152,8 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: University of Toronto
   email: dehan.kong@utoronto.ca
+  archive_affiliation: University of Toronto
+  archive_affiliation_source: https://neuroscience.utoronto.ca/dehan-kong
 
 - Lastname: Kong
   Firstname: Linglong
@@ -120,6 +161,8 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: University of Alberta
   email: lkong@ualberta.ca
+  archive_affiliation: University of Alberta
+  archive_affiliation_source: https://www.ualberta.ca/en/science/news/2020/december/canada-research-chairs-2020.html
 
 - Lastname: Kornak
   Firstname: John
@@ -127,6 +170,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: UCSF
   email: john.kornak@ucsf.edu
+  archive_affiliation: University of California, San Francisco
+  archive_affiliation_source: https://amp.profiles.ucsf.edu/john.kornak
 
 - Lastname: Kundu
   Firstname: Suprateek
@@ -135,6 +180,8 @@
   affil: The University of Texas MD Anderson Cancer Center
   email: skundu2@mdanderson.org
   profile_url: https://faculty.mdanderson.org/profiles/suprateek_kundu.html
+  archive_affiliation: The University of Texas MD Anderson Cancer Center
+  archive_affiliation_source: https://faculty.mdanderson.org/profiles/suprateek_kundu.html
 
 - Lastname: Lazar
   Firstname: Nicole
@@ -142,6 +189,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: Penn State University
   email: nfl5182@psu.edu
+  archive_affiliation: University of Georgia
+  archive_affiliation_source: https://science.psu.edu/news/new-faculty-spotlight-nicole-lazar
 
 - Lastname: Lindquist
   Firstname: Martin
@@ -149,6 +198,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect, Program Chair, Program Chair-Elect]
   affil: Johns Hopkins University
   email: mlindquist@jhu.edu
+  archive_affiliation: Johns Hopkins University
+  archive_affiliation_source: https://publichealth.jhu.edu/faculty/2760/martin-a-lindquist
 
 - Lastname: Li
   Firstname: Lexin
@@ -156,6 +207,8 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: UC Berkeley
   email: lexinli@berkeley.edu
+  archive_affiliation: University of California, Berkeley
+  archive_affiliation_source: https://publichealth.berkeley.edu/people/lexin-li
 
 - Lastname: Linn
   Firstname: Kristin
@@ -163,6 +216,8 @@
   Positions: [Program Chair, Treasurer, Program Chair-Elect, Treasurer]
   affil: University of Pennsylvania
   email: klinn@pennmedicine.upenn.edu
+  archive_affiliation: University of Pennsylvania
+  archive_affiliation_source: https://www.med.upenn.edu/apps/faculty/index.php/g20001140/p8768865
 
 - Lastname: Lukemire
   Firstname: Joshua
@@ -171,6 +226,8 @@
   affil: Emory University
   email: joshua.lukemire@emory.edu
   profile_url: https://sph.emory.edu/profile/faculty/joshua-lukemire
+  archive_affiliation: Emory University
+  archive_affiliation_source: https://sph.emory.edu/profile/faculty/joshua-lukemire
 
 - Lastname: Maitra
   Firstname: Ranjan
@@ -178,6 +235,8 @@
   Positions: [Publications Officer, Publications Officer, Publications Officer]
   affil: Iowa State University
   email: maitra@iastate.edu
+  archive_affiliation: Iowa State University
+  archive_affiliation_source: https://www.stat.iastate.edu/people/ranjan-maitra
 
 - Lastname: Mejia
   Firstname: Amanda
@@ -185,6 +244,8 @@
   Positions: [Statistics in Imaging Section Representative, Statistics in Imaging Section Representative, Statistics in Imaging Section Representative]
   affil: Indiana University
   email: afmejia@iu.edu
+  archive_affiliation: Indiana University
+  archive_affiliation_source: https://luddy.iu.edu/people/mejia-amanda.html
 
 - Lastname: Skelley
   Firstname: Moira
@@ -200,6 +261,8 @@
   Positions: [Statistics in Imaging Section Representative, Statistics in Imaging Section Representative, Statistics in Imaging Section Representative]
   affil: Los Alamos National Laboratory
   email: kary@lanl.gov
+  archive_affiliation: Los Alamos National Laboratory
+  archive_affiliation_source: https://www.sfu.ca/stat-actsci/research/seminars/16-17-seminars.html
 
 - Lastname: Nan
   Firstname: Bin
@@ -207,6 +270,8 @@
   Positions: [Treasurer, Treasurer]
   affil: UC Irvine
   email: nanb@uci.edu
+  archive_affiliation: University of Michigan
+  archive_affiliation_source: https://regents.umich.edu/files/meetings/09-14/2014-09-IV-1-9.pdf
 
 - Lastname: Ogden
   Firstname: Robert
@@ -214,6 +279,8 @@
   Positions: [Statistics in Imaging Section Representative, Statistics in Imaging Section Representative, Statistics in Imaging Section Representative]
   affil: Columbia University
   email: NA
+  archive_affiliation: Columbia University
+  archive_affiliation_source: https://www.publichealth.columbia.edu/profile/r-todd-ogden-phd
 
 - Lastname: Ombao
   Firstname: Hernando
@@ -221,6 +288,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: King Abdullah University of Science and Technology
   email: hernando.ombao@kaust.edu.sa
+  archive_affiliation: King Abdullah University of Science and Technology
+  archive_affiliation_source: https://www.kaust.edu.sa/en/study/faculty/hernando-ombao
 
 - Lastname: Peterson
   Firstname: Rick
@@ -228,6 +297,8 @@
   Positions: [Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison, Staff Liaison]
   affil: American Statistical Association
   email: rick@amstat.org
+  archive_affiliation: American Statistical Association
+  archive_affiliation_source: https://community.amstat.org/zhealthpolicystatsold/aboutus/about
 
 - Lastname: Risk
   Firstname: Benjamin
@@ -235,6 +306,8 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: Emory University
   email: benjamin.risk@emory.edu
+  archive_affiliation: Emory University
+  archive_affiliation_source: https://med.emory.edu/departments/neurology/programs_centers/udall_center/scientists/research_services_core.html
 
 - Lastname: Rotelli
   Firstname: Natalie
@@ -242,6 +315,8 @@
   Positions: [Council of Sections Governing Board Vice Chair, Council of Sections Governing Board Vice Chair, Council of Sections Governing Board Vice Chair]
   affil: Eli Lily
   email: NA
+  archive_affiliation: Eli Lilly and Company
+  archive_affiliation_source: https://higherlogicdownload.s3.amazonaws.com/AMSTAT/73e9da55-ffdc-4d11-be17-b2bda3eba65a/UploadedImages/dwmp_2019/JSM_Diversity_Workshop_and_Mentoring_Program_Agenda.pdf
 
 - Lastname: Rowe
   Firstname: Dan
@@ -249,6 +324,8 @@
   Positions: [Past-Chair, Chair]
   affil: Marquette University
   email: daniel.rowe@marquette.edu
+  archive_affiliation: Marquette University
+  archive_affiliation_source: https://www.marquette.edu/mathematical-and-statistical-sciences/directory/daniel-rowe.php
 
 - Lastname: Scinto
   Firstname: Phil
@@ -256,6 +333,8 @@
   Positions: [Council of Sections Governing Board Vice Chair, Council of Sections Governing Board Vice Chair, Council of Sections Governing Board Vice Chair]
   affil: The Lubrizol Corporation
   email: NA
+  archive_affiliation: The Lubrizol Corporation
+  archive_affiliation_source: https://www.astmtmc.org/ftp/docs/gas/sequenceiii/minutes/2018/IIIMinutes20180612.pdf
 
 - Lastname: Shen
   Firstname: Haipeng
@@ -263,6 +342,11 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: HKU
   email: haipeng@hku.hk
+  archive_affiliation: University of North Carolina at Chapel Hill
+  archive_affiliation_source: https://hub.hku.hk/cris/rp/rp02082
+  archive_affiliations_by_year:
+    '2015': University of North Carolina at Chapel Hill / The University of Hong Kong
+  archive_affiliation_note: Joined Hong Kong in September 2015; both institutions shown for 2015.
 
 - Lastname: Shinohara
   Firstname: Russell
@@ -271,6 +355,8 @@
   affil: University of Pennsylvania
   email: rshi@pennmedicine.upenn.edu
   profile_url: https://www.cceb.upenn.edu/apps/faculty/index.php/g20000340/p8574254
+  archive_affiliation: University of Pennsylvania
+  archive_affiliation_source: https://www.cceb.upenn.edu/apps/faculty/index.php/g20000340/p8574254
 
 - Lastname: Spencer<br> (Jan. 2023 - June 2023)<br> Panpan Zhang<br> (June 2023 - Dec. 2024)
   Firstname: Daniel
@@ -278,13 +364,27 @@
   Positions: [Publications Officer]
   affil: Verisk
   email: danieladamspencer@gmail.com
+  archive_people:
+  - name: Daniel Spencer
+    term: Jan. 2023 - June 2023
+    affiliation: Indiana University
+  - name: Panpan Zhang
+    term: June 2023 - Dec. 2024
+    affiliation: Vanderbilt University
+  archive_affiliation_sources:
+  - https://www.vumc.org/biostatistics/SMI/Lila
+  - https://www.vanderbilt.edu/biostatistics-graduate/panpan-zhang/
+  archive_affiliation_note: 'Daniel Spencer: Indiana is a best-effort inference from his dated 2022 SMI affiliation and IU research appointment; exact 2023 move to
+    Verisk is unconfirmed.'
 
 - Lastname: Srivastava
   Firstname: Anuj
   Years: [2021, 2020, 2019]
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: Florida State University
-  email: anuj@stat.fsu.edu 
+  email: anuj@stat.fsu.edu
+  archive_affiliation: Florida State University
+  archive_affiliation_source: https://datascience.fsu.edu/person/anuj-srivastava
 
 - Lastname: Sweeney
   Firstname: Elizabeth
@@ -292,6 +392,8 @@
   Positions: [Statistics in Imaging Section Representative, Statistics in Imaging Section Representative, Secretary, Secretary]
   affil: University of Pennsylvania
   email: elizabeth.sweeney@pennmedicine.upenn.edu
+  archive_affiliation: University of Pennsylvania
+  archive_affiliation_source: 'User-confirmed: University of Pennsylvania'
 
 - Lastname: Sweeney <br> (Jan. 2023 - July 2023)<br> Yize Zhao<br> (July 2023 - Dec. 2024)
   Firstname: Elizabeth
@@ -299,6 +401,16 @@
   Positions: [Statistics in Imaging Section Representative]
   affil: University of Pennsylvania
   email: elizabeth.sweeney@pennmedicine.upenn.edu
+  archive_people:
+  - name: Elizabeth Sweeney
+    term: Jan. 2023 - July 2023
+    affiliation: University of Pennsylvania
+  - name: Yize Zhao
+    term: July 2023 - Dec. 2024
+    affiliation: Yale University
+  archive_affiliation_sources:
+  - 'User-confirmed: University of Pennsylvania'
+  - https://ysph.yale.edu/profile/yize-zhao/
 
 - Lastname: Vandekar
   Firstname: Simon
@@ -306,6 +418,8 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: Vanderbilt University
   email: simon.vandekar@vumc.org
+  archive_affiliation: Vanderbilt University
+  archive_affiliation_source: https://www.vumc.org/biostatistics/index.php/node/623
 
 - Lastname: Vannucci
   Firstname: Marina
@@ -313,6 +427,8 @@
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: Rice University
   email: marina@rice.edu
+  archive_affiliation: Rice University
+  archive_affiliation_source: https://profiles.rice.edu/faculty/marina-vannucci
 
 - Lastname: Zhang
   Firstname: Fengqing
@@ -320,6 +436,8 @@
   Positions: [Publications Officer, Publications Officer, Publications Officer]
   affil: Drexel University
   email: fengqing.zhang@drexel.edu
+  archive_affiliation: Drexel University
+  archive_affiliation_source: https://drexel.edu/~/media/Files/psychology/faculty/cv/zhang-zoe.ashx?la=en
 
 - Lastname: Zhang
   Firstname: Panpan
@@ -328,6 +446,8 @@
   affil: Vanderbilt University
   email: panpan.zhang@vumc.org
   profile_url: https://www.vanderbilt.edu/biostatistics-graduate/panpan-zhang/
+  archive_affiliation: Vanderbilt University
+  archive_affiliation_source: https://www.vanderbilt.edu/biostatistics-graduate/panpan-zhang/
 
 - Lastname: Zhang
   Firstname: Tingting
@@ -335,6 +455,13 @@
   Positions: [Past-Chair, Chair, Chair-Elect, Program Chair, Program Chair-Elect]
   affil: University of Pittsburgh
   email: TIZ67@pitt.edu
+  archive_affiliation: University of Pittsburgh
+  archive_affiliation_source: https://www.stat.pitt.edu/people/tingting-zhang
+  archive_affiliations_by_year:
+    '2018': University of Virginia
+    '2019': University of Virginia
+    '2020': University of Virginia / University of Pittsburgh
+  archive_affiliation_note: Pittsburgh appointment history places the move from Virginia in 2020; both shown for that year.
 
 - Lastname: Zhang
   Firstname: Zhengwu
@@ -342,6 +469,8 @@
   Positions: [Publications Officer, Publications Officer]
   affil: UNC Chapel Hill
   email: zhengwu_zhang@unc.edu
+  archive_affiliation: University of North Carolina at Chapel Hill
+  archive_affiliation_source: https://zhengwu.github.io/zhengwu-cv.pdf
 
 - Lastname: Zhao
   Firstname: Yi
@@ -358,6 +487,8 @@
   affil: Yale University
   email: yize.zhao@yale.edu
   profile_url: https://ysph.yale.edu/profile/yize-zhao/
+  archive_affiliation: Yale University
+  archive_affiliation_source: https://ysph.yale.edu/profile/yize-zhao/
 
 - Lastname: Zhu
   Firstname: Hongtu
@@ -365,3 +496,5 @@
   Positions: [Past-Chair, Chair]
   affil: UNC Chapel Hill
   email: htzhu@email.unc.edu
+  archive_affiliation: University of North Carolina at Chapel Hill
+  archive_affiliation_source: https://www.stat.vt.edu/content/dam/stat_vt_edu/graphics-and-pdfs/Colloquium/Colloquium-2013-Fall.pdf
