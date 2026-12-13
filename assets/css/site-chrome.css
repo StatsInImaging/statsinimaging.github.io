@@ -85,7 +85,8 @@
 
 /* Page titles: a readable hierarchy for History, Officers, and other pages. */
 .si-content-page > .post-header { margin-bottom: 24px; }
-.si-content-page > .post-header > .post-title {
+.si-content-page > .post-header > .post-title,
+.home > .page-heading {
   margin: 0;
   color: #101d30;
   font-size: 30px;
@@ -95,6 +96,9 @@
 }
 .si-content-page > .post-content > h2 { font-size: 24px; line-height: 1.35; letter-spacing: -.01em; }
 @media (max-width: 600px) {
-  .si-content-page > .post-header > .post-title { font-size: 26px; }
+  .si-content-page > .post-header > .post-title,
+.home > .page-heading { font-size: 26px; }
   .si-content-page > .post-content > h2 { font-size: 22px; }
 }
+
+.home > .page-heading { margin-bottom: 24px; }

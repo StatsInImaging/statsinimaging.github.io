@@ -8,6 +8,9 @@ permalink: /
 redirect_from: /home/
 ---
 
+{% include home_highlights.html %}
+
+
 
 The Statistics in Imaging Section promotes statistics and statisticians’ work in all areas of the imaging sciences. We foster research, education, and influence of statistics and statisticians on imaging science and its associated areas of application.
 

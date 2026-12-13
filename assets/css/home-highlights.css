@@ -1,0 +1,38 @@
+.si-highlights { margin: 28px 0 36px; }
+.si-highlights-header { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; margin-bottom: 14px; }
+.si-highlights-header h2 { margin: 0; color: #101d30; font-size: 20px; font-weight: 600; line-height: 1.4; }
+.si-highlights-header a, .si-highlights-header a:visited { flex-shrink: 0; color: #176579; font-size: 13px; font-weight: 600; }
+.si-highlight-window { border: 1px solid #d5e4eb; border-top: 3px solid #39bcc9; border-radius: 8px; background: linear-gradient(115deg, #eef6f9, #f8fbfc); overflow: hidden; }
+.si-highlight-slide { padding: 28px 30px; }
+.si-highlight-slide + .si-highlight-slide { border-top: 1px solid #d5e4eb; }
+.si-highlights.is-enhanced .si-highlight-window { display: grid; }
+.si-highlights.is-enhanced .si-highlight-slide { grid-area: 1 / 1; min-width: 0; box-sizing: border-box; border: 0; }
+.si-highlight-slide[hidden], .si-highlight-controls[hidden] { display: none !important; }
+/* Invisible slides still size the shared grid cell, preventing page jumps. */
+.si-highlights.is-enhanced .si-highlight-slide[hidden] { display: block !important; visibility: hidden; pointer-events: none; }
+.si-highlight-category { margin: 0 0 12px; color: #176579; font-size: 11px; font-weight: 700; letter-spacing: .055em; text-transform: uppercase; }
+.si-highlight-slide h3 { max-width: 580px; margin: 0 0 14px; color: #101d30; font-size: 25px; font-weight: 600; line-height: 1.3; letter-spacing: -.02em; }
+.si-highlight-summary { max-width: 620px; margin-bottom: 20px; color: #465b6d; font-size: 14px; line-height: 1.7; }
+.si-highlight-slide ul.si-highlight-points { list-style: none; margin: 0 0 16px; padding: 0; }
+.si-highlight-points li { margin: 0 0 10px; font-size: 14px; line-height: 1.5; }
+.si-highlight-points strong { display: block; color: #203b50; font-size: 12px; font-weight: 600; }
+.si-highlight-points li > span { display: block; color: #465b6d; }
+.si-highlight-note { margin: 16px 0 0; color: #667789; font-size: 13px; }
+.si-highlight-link, .si-highlight-link:visited { display: inline-block; padding: 4px 0; color: #176579; font-size: 13px; font-weight: 600; }
+.si-highlight-link > span { margin-left: 6px; }
+.si-highlight-controls { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; }
+.si-highlight-dots, .si-highlight-actions { display: flex; align-items: center; gap: 4px; }
+.si-highlight-controls button { min-width: 40px; min-height: 40px; padding: 8px; border: 0; border-radius: 5px; background: transparent; color: #344f65; cursor: pointer; font: inherit; font-size: 14px; }
+.si-highlight-controls button:hover { background: #edf4f7; }
+.si-highlight-dots button span { display: block; width: 8px; height: 8px; margin: auto; border-radius: 50%; background: #bdcdd8; }
+.si-highlight-dots button[aria-pressed="true"] span { background: #176579; outline: 1px solid #176579; outline-offset: 3px; }
+.si-highlight-count { min-width: 35px; text-align: center; color: #697584; font-size: 12px; }
+.si-highlight-actions [data-highlight-toggle] { padding: 8px 12px; font-size: 12px; }
+.si-highlights a:focus-visible, .si-highlights button:focus-visible { outline: 3px solid #28a5b5; outline-offset: 3px; }
+.si-highlight-status { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 600px) {
+  .si-highlight-slide { padding: 22px; }
+  .si-highlight-slide h3 { font-size: 22px; }
+  .si-highlight-controls { flex-wrap: wrap; gap: 6px; }
+  .si-highlight-controls button { min-width: 36px; }
+}
