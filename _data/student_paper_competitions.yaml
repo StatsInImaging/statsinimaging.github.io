@@ -29,6 +29,16 @@
   Advisor: Taki Shinohara and Haochang Shou
   Track: N/A
 
+- Lastname: Chen
+  Firstname: Yi Tang
+  Year: 2024
+  Conference: SMI
+  Type: Runner-Up
+  Title: Assessment of Glioblastoma Multiforme Tumor Heterogeneity via MRI-Derived Shape and Intensity Features
+  Affil: The Ohio State University
+  Advisor: Sebastian Kurtek
+  Track: Case Studies and Application
+
 - Lastname: Consagra
   Firstname: William
   Year: 2022
@@ -108,6 +118,16 @@
   Affil: Emory University
   Advisor: Ying Guo
   Track: N/A
+
+- Lastname: Hillman
+  Firstname: Noah
+  Year: 2026
+  Conference: SMI
+  Type: Runner-Up
+  Title: Testing for Network Sparsity in Brain-Behavior Associations Using Ordinal Dominance Curves
+  Affil: University of Pennsylvania
+  Advisor: Russell Shinohara and Haochang Shou
+  Track: Applications and Case Studies
 
 - Lastname: Hu
   Firstname: Yifei
@@ -240,6 +260,16 @@
   Track: N/A
 
 - Lastname: Ma
+  Firstname: Guoxuan
+  Year: 2026
+  Conference: SMI
+  Type: Runner-Up
+  Title: Sparse Bayesian Modeling of EEG Channel Interactions Improves P300 Brain-Computer Interface Performance
+  Affil: University of Michigan
+  Advisor: Jian Kang
+  Track: Theory and Method
+
+- Lastname: Ma
   Firstname: Xin
   Year: 2022
   Conference: SMI
@@ -258,6 +288,16 @@
   Affil: Columbia University
   Advisor: Yuanjia Wang
   Track: N/A
+
+- Lastname: Mi
+  Firstname: Yuzi
+  Year: 2026
+  Conference: SMI
+  Type: Winner
+  Title: Bayesian Functional Spatial Partitioning for Boundary Surface Lesion Detection Using 3D MRI 
+  Affil: University of Minnesota
+  Advisor: Lin Zhang and Joe koopmeiners
+  Track: Applications and Case Studies
 
 - Lastname: Park
   Firstname: Jun Young
@@ -325,9 +365,19 @@
   Year: 2023
   Conference: JSM
   Type: Runner-Up
-  Title: Bayesian structural determination by cryo-electron microscopy
+  Title: Bayesian Structural Determination by Cryo-Electron Microscopy
   Affil: Rice University
   Advisor: Meng Li
+  Track: N/A
+
+- Lastname: Tian
+  Firstname: Xinyuan
+  Year: 2026
+  Conference: JSM
+  Type: Runner-Up
+  Title: A Bayesian Deep Learning Framework for Brain Dynamic Functional Connectivity
+  Affil: Yale University
+  Advisor: Yize Zhao
   Track: N/A
 
 - Lastname: Thompson
@@ -411,6 +461,16 @@
   Track: N/A
 
 - Lastname: Wang
+  Firstname: Yiting
+  Year: 2026
+  Conference: JSM
+  Type: Winner
+  Title: Causal Learning of Invalid Instruments for High-Dimensional Imaging Responses
+  Affil: University of Virginia
+  Advisor: Chunlin Li and Shan Yu
+  Track: N/A
+
+- Lastname: Wang
   Firstname: Zihang
   Year: 2024
   Conference: JSM
@@ -460,6 +520,16 @@
   Advisor: Raquel Prado
   Track: N/A
 
+- Lastname: Ye
+  Firstname: Zhengyao
+  Year: 2026
+  Conference: SMI
+  Type: Winner
+  Title: Graph Guided Polygenic-Pleiotropic Architecture Analysis for Imaging-Genetic Data
+  Affil: University of Maryland
+  Advisor: Shuo Chen
+  Track: Theory and Method
+
 - Lastname: Yu
   Firstname: Shan
   Year: 2019
@@ -488,6 +558,16 @@
   Title: A structured multivariate approach for removal of latent batch effects
   Affil: University of Toronto
   Advisor: Jun Young Park
+  Track: N/A
+
+- Lastname: Zhao
+  Firstname: Wei
+  Year: 2026
+  Conference: JSM
+  Type: Runner-Up
+  Title: Estimating Covariate Effects on Functional Connectivity using Voxel-Level fMRI Data
+  Affil: North Carolina State University
+  Advisor: Brian Reich
   Track: N/A
 
 - Lastname: Zhang
@@ -520,6 +600,16 @@
   Advisor: Jian Kang
   Track: N/A
 
+- Lastname: Zhou
+  Firstname: Jingsong
+  Year: 2026
+  Conference: JSM
+  Type: Runner-Up
+  Title: Graph-Guided ComBat (GG-ComBat) - A New Harmonization Method Accounting for Multivariate Dependencies in Multi-Site Neuroimaging Data 
+  Affil: University of Maryland
+  Advisor: Shuo Chen
+  Track: N/A
+
 - Lastname: Shen
   Firstname: Yueyang
   Year: 2024
@@ -550,12 +640,4 @@
   Advisor: Meimei Liu
   Track: Case Studies and Application
 
-- Lastname: Chen
-  Firstname: Yi Tang
-  Year: 2024
-  Conference: SMI
-  Type: Runner-Up
-  Title: Assessment of glioblastoma multiforme tumor heterogeneity via MRI-derived shape and intensity features
-  Affil: The Ohio State University
-  Advisor: Sebastian Kurtek
-  Track: Case Studies and Application
+
