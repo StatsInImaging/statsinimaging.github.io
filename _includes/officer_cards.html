@@ -1,0 +1,24 @@
+{%- assign requested_year = include.requested_year -%}
+{%- assign position_list = "Chair|Past-Chair|Chair-Elect|Treasurer|Secretary|Program Chair|Program Chair-Elect|Publications Officer|Statistics in Imaging Section Representative|Council of Sections Governing Board Vice Chair|Staff Liaison" | split: "|" -%}
+<ul class="si-officer-grid" aria-label="{{ requested_year }} section officers">
+  {%- for position in position_list -%}
+    {%- for officer in site.data.officers -%}
+      {%- for service_year in officer.Years -%}
+        {%- if service_year == requested_year -%}
+          {%- assign index = forloop.index0 -%}
+          {%- assign position_title = officer.Positions[index] -%}
+          {%- if position_title == position -%}
+  <li class="si-officer-card{% if position == 'Chair' %} si-officer-card-chair{% endif %}">
+    <p class="si-officer-role">{{ position | escape }}</p>
+    <h3>{{ officer.Firstname | escape }} {{ officer.Lastname | escape }}</h3>
+    <p class="si-officer-affiliation">{{ officer.affil | escape }}</p>
+    {%- if officer.profile_url -%}
+    <a class="si-officer-profile" href="{{ officer.profile_url | escape }}">View profile <span aria-hidden="true">↗</span><span class="si-officer-sr-only"> of {{ officer.Firstname | escape }} {{ officer.Lastname | escape }}</span></a>
+    {%- endif -%}
+  </li>
+          {%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endfor -%}
+</ul>

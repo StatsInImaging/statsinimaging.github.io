@@ -4,17 +4,20 @@ title: "Officers"
 permalink: /about_officers/
 ---
 
-# Current Section Officers
+<link rel="stylesheet" href="{{ '/assets/css/officers.css' | relative_url }}">
 
-{% include yearly_officer_table.html requested_year=2026 %}
+<div class="si-officers-intro">
+  <p class="si-officers-eyebrow">Section leadership · 2026</p>
+  <h2>Meet our officers</h2>
+  <p>Our officers support the Statistics in Imaging community through scientific programs, member resources, and opportunities to connect.</p>
+</div>
 
-<p align=center>
-<button class="buttonSI" name="button" style="height:20%;width:40%" onclick="window.location.href='/about_officers_all/'"><font size="3">See All Former Officers</font></button>
-</p>
+{% include officer_cards.html requested_year=2026 %}
 
-
-
-
-
-
-
+<div class="si-officers-archive">
+  <div>
+    <h2>Our past leadership</h2>
+    <p>Explore the officers who have helped shape the section.</p>
+  </div>
+  <a href="{{ '/about_officers_all/' | relative_url }}">View former officers <span aria-hidden="true">→</span></a>
+</div>

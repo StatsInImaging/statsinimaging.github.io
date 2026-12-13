@@ -4,9 +4,11 @@ title: "Officers"
 permalink: /about_officers_all/
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/officers.css' | relative_url }}">
+
 # Current Section Officers
 
-{% include yearly_officer_table.html requested_year=2026 %}
+{% include officer_cards.html requested_year=2026 %}
 
 # Previous Section Officers
 

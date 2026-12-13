@@ -1,0 +1,32 @@
+/* Officer directory: names and affiliations, without a table or fixed heights. */
+.si-officers-intro { margin-bottom: 30px; max-width: 650px; }
+.si-officers-eyebrow { color: #176579; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.si-officers-intro h2 { color: #101d30; font-size: 30px; line-height: 1.2; letter-spacing: -.025em; margin-bottom: 14px; }
+.si-officers-intro > p:last-child { color: #566476; line-height: 1.75; margin-bottom: 0; }
+ul.si-officer-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; list-style: none; padding: 0; margin: 0 0 40px; }
+.si-officer-grid > .si-officer-card { display: flex; flex-direction: column; align-items: flex-start; margin: 0; padding: 26px; border: 1px solid #dce5ec; border-top: 3px solid #55bec8; border-radius: 8px; background: #fff; overflow-wrap: anywhere; }
+.si-officer-role { margin: 0 0 16px; color: #426071; font-size: 12px; font-weight: 700; line-height: 1.5; }
+.si-officer-card h3 { margin: 0 0 8px; color: #101d30; font-size: 23px; font-weight: 600; line-height: 1.25; letter-spacing: -.025em; }
+.si-officer-affiliation { margin: 0 0 20px; color: #566476; font-size: 14px; line-height: 1.6; }
+.si-officer-card a.si-officer-profile, .si-officer-card a.si-officer-profile:visited { display: inline-block; margin-top: auto; padding: 4px 0; color: #176579; font-size: 13px; font-weight: 600; text-decoration: none; }
+.si-officer-profile > span[aria-hidden] { margin-left: 8px; }
+.si-officer-card a.si-officer-profile:hover { text-decoration: underline; text-underline-offset: 4px; }
+.si-officer-grid > .si-officer-card-chair { background: #101d30; border-color: #101d30; border-top-color: #55d5df; }
+.si-officer-card-chair h3 { color: #fff; }
+.si-officer-card-chair .si-officer-role { color: #8de5eb; }
+.si-officer-card-chair .si-officer-affiliation { color: #cfdeeb; }
+.si-officer-card-chair a.si-officer-profile, .si-officer-card-chair a.si-officer-profile:visited { color: #8de5eb; }
+.si-officers-archive { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 0 0; border-top: 1px solid #dce5ec; margin-bottom: 12px; }
+.si-officers-archive h2 { margin: 0 0 6px; color: #101d30; font-size: 20px; font-weight: 600; }
+.si-officers-archive p { margin: 0; color: #566476; font-size: 14px; }
+.si-officers-archive > a, .si-officers-archive > a:visited { flex-shrink: 0; display: inline-block; padding: 12px 16px; border: 1px solid #bccedb; border-radius: 6px; color: #176579; font-size: 14px; font-weight: 600; text-decoration: none; }
+.si-officers-archive > a:hover { background: #eef7f8; border-color: #176579; }
+.si-officers-archive > a span { margin-left: 10px; }
+.si-officer-grid a:focus-visible, .si-officers-archive a:focus-visible { outline: 3px solid #28a5b5; outline-offset: 4px; }
+.si-officer-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 600px) {
+  ul.si-officer-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .si-officer-grid > .si-officer-card { padding: 24px; }
+  .si-officers-intro h2 { font-size: 26px; }
+  .si-officers-archive { flex-direction: column; align-items: flex-start; gap: 18px; }
+}

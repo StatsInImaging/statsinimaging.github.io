@@ -47,6 +47,7 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: University of Minnesota
   email: mfiecas@umn.edu
+  profile_url: https://experts.umn.edu/en/persons/mark-fiecas/
 
 - Lastname: Gebregziabher
   Firstname: Mulugeta
@@ -68,6 +69,7 @@
   Positions: [Past-Chair, Chair, Chair-Elect]
   affil: University of California, Los Angeles
   email: mguindani@g.ucla.edu
+  profile_url: https://ph.ucla.edu/about/faculty-staff-directory/michele-guindani
 
 - Lastname: Guo
   Firstname: Ying
@@ -103,6 +105,7 @@
   Positions: [Chair, Chair-Elect, Program Chair, Program Chair-Elect]
   affil: University of Michigan
   email: jiankang@umich.edu
+  profile_url: https://sph.umich.edu/faculty-profiles/kang-jian.html
 
 - Lastname: Kong
   Firstname: Dehan
@@ -129,8 +132,9 @@
   Firstname: Suprateek
   Years: [2026, 2025, 2024]
   Positions: [Program Chair-Elect, Treasurer, Treasurer]
-  affil: MD Anderson
+  affil: The University of Texas MD Anderson Cancer Center
   email: skundu2@mdanderson.org
+  profile_url: https://faculty.mdanderson.org/profiles/suprateek_kundu.html
 
 - Lastname: Lazar
   Firstname: Nicole
@@ -166,6 +170,7 @@
   Positions: [Secretary, Secretary, Secretary, Secretary]
   affil: Emory University
   email: joshua.lukemire@emory.edu
+  profile_url: https://sph.emory.edu/profile/faculty/joshua-lukemire
 
 - Lastname: Maitra
   Firstname: Ranjan
@@ -181,12 +186,13 @@
   affil: Indiana University
   email: afmejia@iu.edu
 
-- Lastname: Moira
-  Firstname: Skelley
+- Lastname: Skelley
+  Firstname: Moira
   Years: [2026]
-  Positions: [Staff Liasion]
+  Positions: [Staff Liaison]
   affil: American Statistical Association
-  email: kmoira@amstat.org
+  email: moira@amstat.org
+  profile_url: https://magazine.amstat.org/blog/2025/05/01/meet-moira-skelley/
 
 - Lastname: Myers
   Firstname: Kary
@@ -264,6 +270,7 @@
   Positions: [Chair-Elect, Program Chair, Program Chair-Elect, Treasurer, Treasurer]
   affil: University of Pennsylvania
   email: rshi@pennmedicine.upenn.edu
+  profile_url: https://www.cceb.upenn.edu/apps/faculty/index.php/g20000340/p8574254
 
 - Lastname: Spencer<br> (Jan. 2023 - June 2023)<br> Panpan Zhang<br> (June 2023 - Dec. 2024)
   Firstname: Daniel
@@ -316,10 +323,11 @@
 
 - Lastname: Zhang
   Firstname: Panpan
-  Years: [2025, 2024]
-  Positions: [Publications Officer, Publications Officer]
+  Years: [2026, 2025, 2024]
+  Positions: [Publications Officer, Publications Officer, Publications Officer]
   affil: Vanderbilt University
   email: panpan.zhang@vumc.org
+  profile_url: https://www.vanderbilt.edu/biostatistics-graduate/panpan-zhang/
 
 - Lastname: Zhang
   Firstname: Tingting
@@ -341,6 +349,7 @@
   Positions: [Treasurer]
   affil: Indiana University
   email: yz125@iu.edu
+  profile_url: https://medicine.iu.edu/faculty/44484/zhao-yi
 
 - Lastname: Zhao
   Firstname: Yize
@@ -348,6 +357,7 @@
   Positions: [Statistics in Imaging Section Representative, Statistics in Imaging Section Representative, Statistics in Imaging Section Representative]
   affil: Yale University
   email: yize.zhao@yale.edu
+  profile_url: https://ysph.yale.edu/profile/yize-zhao/
 
 - Lastname: Zhu
   Firstname: Hongtu
