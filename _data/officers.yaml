@@ -48,6 +48,9 @@
   affil: University of Minnesota
   email: mfiecas@umn.edu
   profile_url: https://experts.umn.edu/en/persons/mark-fiecas/
+  # Service-year affiliations documented in _posts/2024-08-09-2024-si-section-election-results.md
+  affiliations_by_year:
+    "2025": University of Minnesota
 
 - Lastname: Gebregziabher
   Firstname: Mulugeta
@@ -70,6 +73,9 @@
   affil: University of California, Los Angeles
   email: mguindani@g.ucla.edu
   profile_url: https://ph.ucla.edu/about/faculty-staff-directory/michele-guindani
+  # Service-year affiliations documented in _posts/2023-07-10-2023-si-section-election-results.md
+  affiliations_by_year:
+    "2024": University of California, Los Angeles
 
 - Lastname: Guo
   Firstname: Ying
@@ -106,6 +112,9 @@
   affil: University of Michigan
   email: jiankang@umich.edu
   profile_url: https://sph.umich.edu/faculty-profiles/kang-jian.html
+  # Service-year affiliations documented in _posts/2024-08-09-2024-si-section-election-results.md
+  affiliations_by_year:
+    "2025": University of Michigan
 
 - Lastname: Kong
   Firstname: Dehan
@@ -113,6 +122,9 @@
   Positions: [Program Chair, Program Chair-Elect]
   affil: University of Toronto
   email: dehan.kong@utoronto.ca
+  # Service-year affiliations documented in _posts/2023-07-10-2023-si-section-election-results.md
+  affiliations_by_year:
+    "2024": University of Toronto
 
 - Lastname: Kong
   Firstname: Linglong
@@ -135,6 +147,9 @@
   affil: The University of Texas MD Anderson Cancer Center
   email: skundu2@mdanderson.org
   profile_url: https://faculty.mdanderson.org/profiles/suprateek_kundu.html
+  # Service-year affiliations documented in _posts/2024-08-09-2024-si-section-election-results.md
+  affiliations_by_year:
+    "2024": The University of Texas MD Anderson Cancer Center
 
 - Lastname: Lazar
   Firstname: Nicole
@@ -358,6 +373,10 @@
   affil: Yale University
   email: yize.zhao@yale.edu
   profile_url: https://ysph.yale.edu/profile/yize-zhao/
+  # Service-year affiliations documented in _posts/2023-07-10-2023-si-section-election-results.md
+  affiliations_by_year:
+    "2024": Yale University
+    "2025": Yale University
 
 - Lastname: Zhu
   Firstname: Hongtu

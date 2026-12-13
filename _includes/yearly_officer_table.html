@@ -1,44 +1,36 @@
-<head>
-    <link rel="stylesheet" href="{{ site.site }}/assets/css/dropdownmenus.css">
-</head>
-
-<p1>
-  SI {{ include.requested_year }} Officers
-</p1>
-
-{% assign position_list = "Chair|Past-Chair|Chair-Elect|Treasurer|Secretary|Program Chair|Program Chair-Elect|Publications Officer|Statistics in Imaging Section Representative|Council of Sections Governing Board Vice Chair|Staff Liaison" | split: "|" %}
-
-{% assign requested_year = include.requested_year %}
-{% assign yearly_officer_list = site.data.officers | where_exp:"item", "item.Years contains requested_year" %}
-<table class="tableSI">
-<colgroup>
-<col width="70%" />
-<col width="30%" />
-</colgroup>
-<thead>
-<tr class="header">
-<th class="headerSI">Position</th>
-<th class="headerSI">Officer</th>
-</tr>
-</thead>
-{% for position in position_list %}
-  {% for officer in yearly_officer_list %}
-    {% for service_year in officer.Years %}
-      {% if service_year == requested_year %}
-        {% assign index = forloop.index0 %}
-        {% assign position_title = officer.Positions[index] %}
-        {% if position_title == position %}
-            <tr>
-            <td>
-            <b>{{position}}</b>
-            </td>
-            <td>
-            {{ officer.Firstname }} {{ officer.Lastname }}
-            </td>
-            </tr>
-        {% endif %}
-      {% endif %}
-    {% endfor %}
-  {% endfor %}
-{% endfor %}
-</table>
+{%- assign requested_year = include.requested_year -%}
+{%- assign year_key = requested_year | append: "" -%}
+{%- assign position_list = "Chair|Past-Chair|Chair-Elect|Treasurer|Secretary|Program Chair|Program Chair-Elect|Publications Officer|Statistics in Imaging Section Representative|Council of Sections Governing Board Vice Chair|Staff Liaison" | split: "|" -%}
+<details class="si-officer-year" id="officers-{{ requested_year }}"{% if include.initially_open %} open{% endif %}>
+  <summary>
+    <h2>{{ requested_year }}</h2>
+    <span class="si-year-description">Section officers</span>
+    <span class="si-year-toggle" aria-hidden="true"></span>
+  </summary>
+  <dl class="si-former-officers" aria-label="{{ requested_year }} section officers">
+    {%- for position in position_list -%}
+      {%- for officer in site.data.officers -%}
+        {%- for service_year in officer.Years -%}
+          {%- if service_year == requested_year -%}
+            {%- assign index = forloop.index0 -%}
+            {%- assign position_title = officer.Positions[index] -%}
+            {%- if position_title == position -%}
+    <div class="si-former-officer">
+      <dt>{{ position | escape }}</dt>
+      <dd>
+        <span class="si-former-name">{{ officer.Firstname | escape }} {{ officer.Lastname | escape | replace: '&lt;br&gt;', '<br>' }}</span>
+        {%- if officer.affiliations_by_year -%}
+          {%- assign affiliation = officer.affiliations_by_year[year_key] -%}
+          {%- if affiliation -%}
+        <span class="si-former-affiliation">{{ affiliation | escape }}</span>
+          {%- endif -%}
+        {%- endif -%}
+      </dd>
+    </div>
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  </dl>
+</details>
