@@ -1,56 +1,36 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: page
 title: "News and Announcements"
 permalink: /news_announcements/
 ---
-<script>
-  function showFun(pID, pbnID) {
-    var x = document.getElementById(pID);
-    var bntext = document.getElementById(pbnID);
-    if (x.style.display === "none") {
-      x.style.display = "block";
-      bntext.innerText = "Hide Description";
-    } else {
-      x.style.display = "none";
-      bntext.innerText = "Show Description";
-    }
-  }
-</script>
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
 
-<p style="font-family:verdana;" align=left>
-<b>Please email <a href = "mailto: statsinimaging@gmail.com">statsinimaging@gmail.com</a> to submit a news item.</b>
-</p>
-</br>
+<link rel="stylesheet" href="{{ '/assets/css/news.css' | relative_url }}">
+<div class="si-news">
+<nav class="si-about-related" aria-label="News links">
+  <a href="mailto:statsinimaging@gmail.com">Submit a news item by email <span aria-hidden="true">↗</span></a>
+  <a href="#archive">Earlier announcements <span aria-hidden="true">↓</span></a>
+</nav>
 
-<ul class="post-list">
-  {%- for post in site.posts -%}
+{% assign featured = site.posts | where: "featured", true | sort: "news_order" %}
+{% for post in featured %}
+<article class="si-about-panel">
+  <p class="si-about-eyebrow">{{ post.topic | escape }} · <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
+  <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+  {{ post.content }}
+</article>
+{% endfor %}
+
+<h2 id="archive">Earlier announcements</h2>
+<ul class="si-news-archive">
+  {% for post in site.posts %}
+  {% unless post.featured %}
   <li>
-    {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
-    <span class="post-meta"><i class="fa fa-calendar" aria-hidden="true"></i>  {{ post.date | date: date_format }}</span> 
-    <span class="post-meta" style="float:right;">Category: {{ post.categories }}</span>
-    
-    <h3>
-      {{ post.title | escape }}
-    </h3>
-    <!-- {{post.content | size}} -->
-    {%- if  post.content.size > 200 -%}
-    
-      {{ post.content | strip_html  |truncate: 200 }} 
-      <!-- {{ post.excerpt }} -->
-    
-      <a  href="{{ post.url | relative_url }}">
-        Read more
-      </a>
-    {% else %}
-      {{ post.content}} 
-    {%- endif -%}
-</br>
-<hr style="border:1px solid #DEDEDE">
+    <p class="si-about-eyebrow"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% if post.categories.size > 0 %} · {{ post.categories | join: " / " | escape }}{% endif %}</p>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <p>{{ post.content | strip_html | normalize_whitespace | truncate: 200 }}</p>
   </li>
-  {%- endfor -%}
+  {% endunless %}
+  {% endfor %}
 </ul>
-
-<!-- <p class="rss-subscribe">subscribe <a href="{{ " /feed.xml" | relative_url }}">via RSS</a></p> -->
+</div>

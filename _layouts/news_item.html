@@ -1,0 +1,11 @@
+---
+layout: page
+---
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
+<div class="si-about-panel">
+  <p class="si-about-eyebrow">{{ page.topic | escape }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  {{ content }}
+</div>
+<nav class="si-about-related" aria-label="Section news">
+  <a href="{{ '/news_announcements/' | relative_url }}">← All news and announcements</a>
+</nav>

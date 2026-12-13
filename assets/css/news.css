@@ -1,0 +1,10 @@
+.si-news > nav { margin-bottom: 12px; }
+.si-news a:focus-visible { outline: 3px solid #28a5b5; outline-offset: 4px; }
+.si-news h2 a, .si-news h2 a:visited { color: inherit; }
+.si-news #archive { margin: 36px 0 16px; color: #101d30; font-size: 22px; font-weight: 600; }
+.si-news-archive { list-style: none; margin: 0; padding: 0; }
+.si-news-archive li { padding: 20px 0; border-top: 1px solid #dce5ec; overflow-wrap: anywhere; }
+.si-news-archive .si-about-eyebrow { margin-bottom: 6px; }
+.si-news-archive h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.4; font-weight: 600; }
+.si-news-archive h3 a, .si-news-archive h3 a:visited { color: #101d30; }
+.si-news-archive li > p:last-child { margin: 0; color: #566476; font-size: 14px; line-height: 1.65; }
