@@ -40,11 +40,11 @@
 
 - id: smi-journal
   category: Call for papers · Deadline December 31, 2026
-  title: SMI Conference Series Highlights
+  title: SMI 2026 Conference Highlights
   summary: Submit your research to the special issue of Statistics and Data Science in Imaging.
   points:
     - label: Eligible contributions
-      text: Keynote and invited talks, student papers, and posters from SMI conferences
+      text: Keynote and invited talks, student papers, and posters from SMI 2026
     - label: Manuscripts
       text: Full-length and short research papers are considered through peer review
   link_label: View the call for papers
