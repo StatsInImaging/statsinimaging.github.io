@@ -4,33 +4,19 @@ title: "News and Announcements"
 permalink: /news_announcements/
 ---
 <link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
-
 <link rel="stylesheet" href="{{ '/assets/css/news.css' | relative_url }}">
 <div class="si-news">
 <nav class="si-about-related" aria-label="News links">
   <a href="mailto:statsinimaging@gmail.com">Submit a news item by email <span aria-hidden="true">↗</span></a>
-  <a href="#archive">Earlier announcements <span aria-hidden="true">↓</span></a>
 </nav>
 
-{% assign featured = site.posts | where: "featured", true | sort: "news_order" %}
-{% for post in featured %}
-<article class="si-about-panel">
-  <p class="si-about-eyebrow">{{ post.topic | escape }} · <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %-d, %Y" }}</time></p>
-  <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-  {{ post.content }}
-</article>
-{% endfor %}
-
-<h2 id="archive">Earlier announcements</h2>
-<ul class="si-news-archive">
+<ul class="si-news-list">
   {% for post in site.posts %}
-  {% unless post.featured %}
   <li>
     <p class="si-about-eyebrow"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>{% if post.categories.size > 0 %} · {{ post.categories | join: " / " | escape }}{% endif %}</p>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-    <p>{{ post.content | strip_html | normalize_whitespace | truncate: 200 }}</p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    <p>{{ post.summary | default: post.content | strip_html | normalize_whitespace | truncate: 200 }}</p>
   </li>
-  {% endunless %}
   {% endfor %}
 </ul>
 </div>
