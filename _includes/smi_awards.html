@@ -1,0 +1,28 @@
+{% assign recipients = site.data.student_paper_competitions | where: "Conference", "SMI" | where: "Year", include.year %}
+{% assign tracks = recipients | map: "Track" | uniq %}
+{% assign distinctions = "Co-Winner|Winner|Runner-Up" | split: "|" %}
+<section class="si-about-panel si-jsm-awards" id="smi-{{ include.year }}" aria-labelledby="smi-heading-{{ include.year }}">
+  <h2 id="smi-heading-{{ include.year }}">{{ include.year | replace: "-", "–" }} award recipients</h2>
+  {% for track in tracks %}
+    {% assign entrants = recipients | where: "Track", track %}
+    {% if track != "N/A" %}
+    <p class="si-about-eyebrow">{{ track | escape }}</p>
+    {% endif %}
+    {% for distinction in distinctions %}
+      {% assign group = entrants | where: "Type", distinction %}
+      {% for student in group %}
+      <article class="si-jsm-entry">
+        <header>
+          <h3>{{ student.Firstname | escape }} {{ student.Lastname | escape }}</h3>
+          <span class="si-about-eyebrow">{{ student.Type | escape }}</span>
+        </header>
+        <p class="si-jsm-affiliation">{{ student.Affil | escape }}</p>
+        <p class="si-jsm-title"><cite>{{ student.Title | strip | escape }}</cite></p>
+        {% if student.Advisor != blank %}
+        <p class="si-jsm-advisor"><strong>{% if student.Advisor contains " and " %}Advisors{% else %}Advisor{% endif %}</strong> · {{ student.Advisor | escape }}</p>
+        {% endif %}
+      </article>
+      {% endfor %}
+    {% endfor %}
+  {% endfor %}
+</section>
