@@ -3,6 +3,6 @@
 .si-news-list { list-style: none; margin: 0; padding: 0; }
 .si-news-list li { padding: 20px 0; border-top: 1px solid #dce5ec; overflow-wrap: anywhere; }
 .si-news-list .si-about-eyebrow { margin-bottom: 6px; }
-.si-news-list h2 { margin: 0 0 8px; font-size: 18px; line-height: 1.4; font-weight: 600; }
+.si-news .si-news-list h2 { margin: 0 0 6px; font-size: 16px; line-height: 1.4; font-weight: 600; }
 .si-news-list h2 a, .si-news-list h2 a:visited { color: #101d30; }
 .si-news-list li > p:last-child { margin: 0; color: #566476; font-size: 14px; line-height: 1.65; }
