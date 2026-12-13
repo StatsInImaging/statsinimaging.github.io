@@ -2,7 +2,7 @@
 {% assign tracks = recipients | map: "Track" | uniq %}
 {% assign distinctions = "Co-Winner|Winner|Runner-Up" | split: "|" %}
 <section class="si-about-panel si-jsm-awards" id="smi-{{ include.year }}" aria-labelledby="smi-heading-{{ include.year }}">
-  <h2 id="smi-heading-{{ include.year }}">{{ include.year | replace: "-", "–" }} award recipients</h2>
+  <h2 id="smi-heading-{{ include.year }}">{{ include.year }} award recipients</h2>
   {% for track in tracks %}
     {% assign entrants = recipients | where: "Track", track %}
     {% if track != "N/A" %}
