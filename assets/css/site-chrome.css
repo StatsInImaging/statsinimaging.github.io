@@ -1,0 +1,84 @@
+/* Shared header and footer. Keep the logo in normal flow at its natural ratio. */
+.si-shell { width: calc(100% - 64px); max-width: 1160px; margin: 0 auto; }
+.site-header.si-header { border: 0; position: relative; }
+.si-masthead {
+  background: linear-gradient(90deg, rgba(0, 18, 34, .28), rgba(0, 18, 34, .72)), url('../ASA_SI_logo_dark.jpg') center 48% / cover;
+  background-color: #001e39;
+  border-top: 4px solid #39d3df;
+}
+.si-masthead-inner { display: flex; align-items: center; justify-content: space-between; gap: 48px; padding: 38px 0; }
+.si-brand { display: block; flex: 1 1 700px; min-width: 0; max-width: 760px; }
+.si-brand img { display: block; width: 100%; height: auto; }
+.si-membership { flex: 0 0 auto; display: flex; flex-direction: column; align-items: flex-start; gap: 9px; }
+.si-membership > span { color: #e1edf6; font-size: 13px; }
+.si-membership small { color: #c4d5e4; font-size: 11px; max-width: 230px; line-height: 1.5; }
+.si-header a.si-join, .si-header a.si-join:visited {
+  display: inline-flex; align-items: center; gap: 36px; padding: 12px 20px;
+  border: 1px solid #7ce5ec; border-radius: 6px; background: #7ce5ec; color: #062b43;
+  font-size: 15px; font-weight: 700; text-decoration: none; transition: background .15s, box-shadow .15s;
+}
+.si-header a.si-join:hover { background: #b0f5f7; box-shadow: 0 4px 18px rgba(0, 0, 0, .2); }
+.si-nav { background: #101d30; border-bottom: 1px solid #233b52; }
+.si-nav ul { list-style: none; margin: 0; padding: 0; }
+.si-menu { display: flex; justify-content: space-between; gap: 12px; }
+.si-menu > li { position: relative; margin: 0; }
+.si-nav a, .si-nav a:visited { display: block; color: #eef4f9; text-decoration: none; font-size: 14px; font-weight: 600; }
+.si-menu > li > a { padding: 17px 12px; }
+.si-menu > li > a > span { margin-left: 8px; color: #7ce5ec; }
+.si-nav a:hover { color: #7ce5ec; background: #1a2e45; }
+.si-nav .si-submenu {
+  display: none; position: absolute; top: 100%; left: 0; min-width: 210px;
+  width: max-content; max-width: 310px; padding: 8px; background: #101d30;
+  border: 1px solid #30465b; border-radius: 0 0 8px 8px; box-shadow: 0 12px 24px #001e3933; z-index: 20;
+}
+.si-submenu a { padding: 10px 12px; border-radius: 4px; }
+.si-dropdown:hover > .si-submenu, .si-dropdown:focus-within > .si-submenu { display: block; }
+.si-menu > li:last-child .si-submenu { right: 0; left: auto; }
+.si-menu-toggle, .si-menu-label { display: none; }
+.si-header a:focus-visible, .si-footer a:focus-visible { outline: 3px solid #7ce5ec; outline-offset: 4px; }
+.site-footer.si-footer { padding: 48px 0 0; border-top: 3px solid #39d3df; background: #101d30; color: #c5d3e0; }
+.si-footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1.2fr; gap: 56px; padding-bottom: 40px; }
+.si-footer .si-eyebrow { margin: 0 0 10px; color: #7ce5ec; font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.si-footer h2 { margin: 0 0 12px; color: #fff; font-size: 24px; letter-spacing: -.02em; line-height: 1.25; }
+.si-footer-about > p:not(.si-eyebrow) { max-width: 350px; margin-bottom: 18px; font-size: 14px; line-height: 1.7; }
+.si-footer h3 { margin: 0 0 16px; color: #fff; font-size: 14px; font-weight: 600; }
+.si-footer ul { list-style: none; margin: 0; padding: 0; }
+.si-footer li { margin-bottom: 10px; }
+.si-footer a, .si-footer a:visited { color: #c5d3e0; font-size: 14px; text-decoration: none; }
+.si-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.si-footer a.si-footer-join { display: inline-block; color: #7ce5ec; font-weight: 600; }
+.si-footer-join span { margin-left: 12px; }
+.si-footer-connect { min-width: 0; overflow-wrap: anywhere; }
+.si-social-links { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 18px; }
+.si-footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding: 20px 0; border-top: 1px solid #304156; }
+.si-footer-bottom, .si-footer-bottom a { font-size: 12px; color: #acbfd1; }
+@media (max-width: 900px) {
+  .si-masthead-inner { gap: 28px; padding: 30px 0; }
+  .si-membership > span { display: none; }
+  .si-membership small { max-width: 180px; }
+  .si-menu { gap: 0; }
+  .si-menu > li > a { font-size: 12px; padding: 16px 8px; }
+  .si-footer-grid { gap: 28px; grid-template-columns: 1.4fr 1fr; }
+  .si-footer-connect { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .si-shell { width: calc(100% - 40px); }
+  .si-masthead-inner { flex-direction: column; align-items: stretch; gap: 24px; padding: 28px 0 24px; }
+  .si-brand { flex: none; width: 100%; }
+  .si-membership { align-items: center; }
+  .si-membership small { max-width: none; font-size: 11px; text-align: center; }
+  .si-header a.si-join { padding: 10px 20px; font-size: 14px; }
+  .si-menu-label { display: flex; align-items: center; gap: 10px; padding: 14px 0; color: #fff; font-size: 14px; cursor: pointer; }
+  .si-menu-label span { color: #7ce5ec; }
+  .si-menu-toggle { display: block; position: absolute; width: 1px; height: 1px; opacity: 0; }
+  .si-menu-toggle:focus-visible + .si-menu-label { outline: 3px solid #7ce5ec; outline-offset: 2px; }
+  .si-menu { display: none; padding-bottom: 16px !important; }
+  .si-menu-toggle:checked ~ .si-menu { display: block; }
+  .si-menu > li > a { font-size: 14px; padding: 12px 0; }
+  .si-nav .si-submenu { display: block; position: static; min-width: 0; width: auto; max-width: none; padding: 0 0 8px 12px; border: 0; border-left: 1px solid #30465b; border-radius: 0; box-shadow: none; }
+  .si-submenu a { font-size: 13px; font-weight: 400; padding: 8px 12px; }
+  .site-footer.si-footer { padding-top: 36px; }
+  .si-footer-grid { grid-template-columns: 1fr; gap: 28px; padding-bottom: 30px; }
+  .si-footer-bottom { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) { .si-header a.si-join { transition: none; } }

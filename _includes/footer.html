@@ -1,0 +1,37 @@
+<footer class="site-footer si-footer">
+  <div class="si-shell">
+    <div class="si-footer-grid">
+      <div class="si-footer-about">
+        <p class="si-eyebrow">American Statistical Association</p>
+        <h2>Statistics in Imaging</h2>
+        <p>Connecting statisticians and imaging scientists through research, education, and community.</p>
+        <a class="si-footer-join" href="https://www.amstat.org/membership">Become part of SI <span aria-hidden="true">↗</span></a>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="{{ '/about_officers/' | relative_url }}">Meet our officers</a></li>
+          <li><a href="{{ '/events/' | relative_url }}">Meetings &amp; workshops</a></li>
+          <li><a href="{{ '/competitions_home/' | relative_url }}">Student awards</a></li>
+          <li><a href="{{ '/resources_home/' | relative_url }}">Resources</a></li>
+        </ul>
+      </nav>
+      <div class="si-footer-connect">
+        <h3>Stay connected</h3>
+        <a href="mailto:{{ site.email | escape }}">{{ site.email | escape }}</a>
+        <div class="si-social-links">
+          {%- if site.twitter_username -%}
+          <a href="https://twitter.com/{{ site.twitter_username | escape }}">X / Twitter <span aria-hidden="true">↗</span></a>
+          {%- endif -%}
+          {%- if site.github_username -%}
+          <a href="https://github.com/{{ site.github_username | escape }}">GitHub <span aria-hidden="true">↗</span></a>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+    <div class="si-footer-bottom">
+      <span>&copy; {{ 'now' | date: '%Y' }} ASA Statistics in Imaging Section</span>
+      <a href="https://www.amstat.org/">American Statistical Association <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
