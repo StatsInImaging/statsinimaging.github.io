@@ -1,25 +1,43 @@
 ---
 layout: page
-title: "ASA SI Working Groups"
+title: "Working Groups"
 permalink: /about_workinggroups/
 ---
 
-Statistics in Imaging Virtual Working Group
-==================
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
 
-The Statistics in Imaging Virtual Working Group is an informal virtual monthly meeting that typically features one or more talks and opportunities for discussion. The Virtual Working Group was established in 2022. Its goals are to provide a forum for researchers to present both work in progress and completed work, to network between conferences, and to continue learning.  The date and time are determined by the availability of each month’s presenters.  Talks are recorded and made available for those not able to attend. The Virtual Working Group Leaders: Julia Fisher (2023-pres),  Dan Spencer (2022).   
+<div class="si-about-intro">
+  <p class="si-about-eyebrow">About SI · Collaboration</p>
+  <h2>Connecting our community</h2>
+  <p>The <strong>Statistics in Imaging (SI) Section</strong> of the American Statistical Association (ASA) brings members together to share research and support the section’s website through its working groups.</p>
+</div>
 
-<hr style="border:1px solid #DEDEDE">
+<section class="si-about-panel" aria-labelledby="virtual-working-group">
+  <p class="si-about-eyebrow">Established 2022</p>
+  <h2 id="virtual-working-group">Virtual Working Group</h2>
+  <p>The Statistics in Imaging Virtual Working Group hosts informal monthly online meetings with talks and discussion. It provides a forum to <strong>share work in progress and completed research</strong>, connect between conferences, and continue learning.</p>
+  <dl class="si-about-facts">
+    <div><dt>Meeting schedule</dt><dd>Dates and times are arranged around each month’s presenters.</dd></div>
+    <div><dt>Recordings</dt><dd>Talks are recorded for those unable to attend live.</dd></div>
+    <div><dt>Leadership</dt><dd>Julia Fisher <span class="si-about-term">2023–present</span><br>Daniel Spencer <span class="si-about-term">2022</span></dd></div>
+  </dl>
+</section>
 
-&nbsp;
+<section class="si-about-panel" aria-labelledby="website-working-group">
+  <p class="si-about-eyebrow">Established 2023</p>
+  <h2 id="website-working-group">Website Working Group</h2>
+  <p>The Website Working Group developed the SI Section’s website, <a href="https://www.statsinimaging.org/">www.statsinimaging.org</a>, which launched in <strong>August 2023</strong>.</p>
+  <h3>Group members</h3>
+  <ul class="si-about-members">
+    <li>Panpan Zhang</li>
+    <li>Joshua Lukemire</li>
+    <li>Dayu Sun</li>
+    <li>Ying Guo</li>
+  </ul>
+  <p class="si-about-acknowledgment">The section thanks <strong>Joseph Lukemire</strong> for consulting on the website and <strong>Daniel Spencer</strong> for contributing during its early development.</p>
+</section>
 
-SI Website Working Group
-==================
-
-The SI Website working group was established in 2023 to develop the new website, [www.statsinimaging.org](https://www.statsinimaging.org), for the ASA Statistics in Imaging Section. The working group consists of Panpan Zhang, Joshua Lukemire, Dayu Sun, and Ying Guo. The new website was released in August 2023. The working group also would like to thank Joseph Lukemire for consulting on the website and Dan Spencer for contributing to the working group during the early phase of the development.
-
-
-
-
-
-
+<nav class="si-about-related" aria-label="Explore the section">
+  <a href="{{ '/about_history/' | relative_url }}">Read our history <span aria-hidden="true">→</span></a>
+  <a href="{{ '/news_announcements/' | relative_url }}">See section news <span aria-hidden="true">→</span></a>
+</nav>

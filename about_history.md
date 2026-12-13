@@ -1,26 +1,33 @@
 ---
 layout: page
-title: "ASA SI History"
+title: "History"
 permalink: /about_history/
 ---
 
-The ASA Section on Statistics in Imaging was founded January 1, 2012. The founding Officers were Dr. Daniel B. Rowe, Dr. DuBois Bowman, Dr. Brian Caffo, Dr. Martin Lindquist, Dr. Ranjan Maitra, Dr. Kary Myers, Dr. Thomas Nichols, Dr. Hernando Ombao, Dr. Hongtu Zhu.
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
 
-## Founding Officers
+<div class="si-about-intro">
+  <p class="si-about-eyebrow">About SI · Established 2012</p>
+  <h2>Our beginnings</h2>
+  <p>The <strong>Statistics in Imaging (SI) Section</strong> of the American Statistical Association (ASA) was founded on <strong>January 1, 2012</strong>.</p>
+</div>
 
-* Chair: Dan Rowe (Marquette University)
-* Chair-elect: Hongtu Zhu (University of North Carolina)
-* Secretary: Brian Caffo (Johns Hopkins University)
-* Treasurer: DuBois Bowman (Emory University)
-* Program Chair: Martin Lindquist (Columbia University)
-* Program Chair-elect: Hernando Ombao (Brown University)
-* Publications Liaison: Ranjan Maitra (Iowa State University)
-* COS Representative: Kary Myers (Los Alamos National Laboratory)
-  
+<section class="si-about-panel" aria-labelledby="founding-leadership">
+  <h2 id="founding-leadership">Founding leadership</h2>
+  <dl class="si-about-roster">
+    <div><dt>Chair</dt><dd>Daniel B. Rowe<span>Marquette University</span></dd></div>
+    <div><dt>Chair-Elect</dt><dd>Hongtu Zhu<span>University of North Carolina</span></dd></div>
+    <div><dt>Secretary</dt><dd>Brian Caffo<span>Johns Hopkins University</span></dd></div>
+    <div><dt>Treasurer</dt><dd>DuBois Bowman<span>Emory University</span></dd></div>
+    <div><dt>Program Chair</dt><dd>Martin Lindquist<span>Columbia University</span></dd></div>
+    <div><dt>Program Chair-Elect</dt><dd>Hernando Ombao<span>Brown University</span></dd></div>
+    <div><dt>Publications Liaison</dt><dd>Ranjan Maitra<span>Iowa State University</span></dd></div>
+    <div><dt>Council of Sections Representative</dt><dd>Kary Myers<span>Los Alamos National Laboratory</span></dd></div>
+    <div><dt>Founding officer</dt><dd>Thomas Nichols</dd></div>
+  </dl>
+</section>
 
-
-
-
-
-
-
+<nav class="si-about-related" aria-label="Explore the section">
+  <a href="{{ '/about_officers/' | relative_url }}">Meet our current officers <span aria-hidden="true">→</span></a>
+  <a href="{{ '/about_workinggroups/' | relative_url }}">Explore our working groups <span aria-hidden="true">→</span></a>
+</nav>
