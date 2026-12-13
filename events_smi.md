@@ -1,58 +1,49 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-
 layout: page
-title: The Statistical Methods in Imaging (SMI) Conference
+title: SMI Meetings
 permalink: /events_smi/
 ---
 
-The Statistical Methods in Imaging (SMI) conference is an annual meeting of the ASA Statistics in Imaging Section. The conference aims to gather together investigators working on methods and applications in a diverse array of imaging science areas, including neuroimaging, immunofluorescence imaging, and geospatial imaging.
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
 
-<hr style="border:1px solid #DEDEDE">
+<div class="si-about-intro">
+  <p>The <strong>Statistical Methods in Imaging (SMI) conference</strong> is the annual meeting of the ASA Statistics in Imaging Section. It brings together researchers who develop and apply statistical methods in fields such as neuroimaging, immunofluorescence imaging, and geospatial imaging.</p>
+</div>
 
-&nbsp;
+<section class="si-about-panel" aria-labelledby="smi-2027">
+  <p class="si-about-eyebrow">June 2–4, 2027 · College Park, MD</p>
+  <h2 id="smi-2027">SMI 2027 in Maryland</h2>
+  <p>Join us at the <strong>Adele H. Stamp Student Union</strong> at the University of Maryland, College Park. <strong>Shuo Chen</strong> and <strong>Tianzhou Ma</strong> are organizing the conference.</p>
+  <h3>Submission deadlines</h3>
+  <dl class="si-about-facts">
+    <div><dt>March 1, 2027</dt><dd>Short course and tutorial proposals</dd></div>
+    <div><dt>March 10, 2027</dt><dd>Poster abstracts</dd></div>
+    <div><dt>March 15, 2027</dt><dd>Student papers</dd></div>
+  </dl>
+  <p class="si-about-acknowledgment">The conference website is coming soon and will include submission instructions.</p>
+</section>
 
-Incoming SMI Meeting
-==============
-
-<img src = "https://brand.umich.edu/assets/brand/style-guide/logo-guidelines/U-M_Logo-Hex.png" width = "50" height = "50">&nbsp;[SMI 2026](https://asa-sii.github.io/website/ASA-SII-2026/): **University of Michigan**, Ann Arbor, MI
-
-<img src = "https://statsinimaging.github.io/assets/UM-campus.jpg" width = "600" height = "400">
-
-<hr style="border:1px solid #DEDEDE">
-
-&nbsp;
-
-Past SMI Meetings
-==============
-<img src = "https://brand.rice.edu/sites/g/files/bxs2591/files/2019-08/190308_Rice_Mechanical_Brand_Standards_Logos-2.png" width = "50" height = "50">&nbsp;[SMI 2025](https://statistics.rice.edu/events/2025-statistical-methods-imaging-conference): **Rice University**, Houston, TX
-
-<img src = "https://upload.wikimedia.org/wikipedia/commons/4/47/Indiana_Hoosiers_logo.svg" width = "50" height = "50">&nbsp;[SMI 2024](https://medicine.iu.edu/biostatistics/news-events/statistical-methods-in-imaging-conference): **Indiana University School of Medicine**, Indianapolis, IN
-
-<img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/University_of_Minnesota_Logo.svg/768px-University_of_Minnesota_Logo.svg.png?20200121234844" width = "50" height = "50">&nbsp;[SMI 2023](https://www.sph.umn.edu/events-calendar/statistical-methods-in-imaging-2023/): **University of Minnesota**, Minneapolis, MN
-
-<img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Vanderbilt_Commodores_%282022%29_logo.svg/225px-Vanderbilt_Commodores_%282022%29_logo.svg.png" width = "50" height = "50">&nbsp;[SMI 2022](https://www.vumc.org/biostatistics/smi/): **Vanderbilt University**, Nashville, TN
-
-<img src = "https://garyhaukcom.files.wordpress.com/2015/11/eshield_2801.jpg" width = "45" height = "50">&nbsp;&nbsp;[SMI 2021](https://scholarblogs.emory.edu/smi2021/): **Emory University**, Atlanta, GA
-
-<img src = "https://upload.wikimedia.org/wikipedia/en/thumb/0/0e/University_of_California%2C_Irvine_seal.svg/225px-University_of_California%2C_Irvine_seal.svg.png" width = "50" height = "50">&nbsp;[SMI 2019](https://sites.uci.edu/smi2019/): **University of California Irvine**, Irvine, CA
-
-<img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UPenn_shield_with_banner.svg/225px-UPenn_shield_with_banner.svg.png" width = "50" height = "50">&nbsp;[SMI 2018](https://smi2018.netlify.app/): **University of Pennsylvania**, Philadelphia, PA
-
-<img src = "https://upload.wikimedia.org/wikipedia/en/f/fb/University_of_Pittsburgh_seal.svg" width = "50" height = "50">&nbsp;[SMI 2017](https://www.eventbrite.com/e/statistical-methods-in-imaging-conference-registration-29081426329/): **University of Pittsburgh**, Pittsburgh, PA
-
-<img src = "https://upload.wikimedia.org/wikipedia/commons/0/02/Seal_of_the_University_of_Colorado.svg" width = "50" height = "50">&nbsp;SMI 2016: **University of Corolado**, Boulder, CO
-
-<img src = "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Michigan_Wolverines_logo.svg/441px-Michigan_Wolverines_logo.svg.png" width = "50" height = "50">&nbsp;SMI 2015: **University of Michigan**, Ann Arbor, MI
-
-<p align=center>
-<button class="buttonSI" name="button" style="height:20%;width:40%" onclick="window.location.href='https://statsinimaging.github.io/smimap/map.html'"><font size="3">SMI Footprints</font></button>
-</p>
-
-&nbsp;
+<section class="si-about-panel" aria-labelledby="past-meetings">
+  <h2 id="past-meetings">Past SMI meetings</h2>
+  <dl class="si-about-roster">
+    <div><dt><a href="https://asa-sii.github.io/website/ASA-SII-2026/">SMI 2026 <span aria-hidden="true">↗</span></a></dt><dd>University of Michigan<span>Ann Arbor, MI</span></dd></div>
+    <div><dt><a href="https://statistics.rice.edu/events/2025-statistical-methods-imaging-conference">SMI 2025 <span aria-hidden="true">↗</span></a></dt><dd>Rice University<span>Houston, TX</span></dd></div>
+    <div><dt><a href="https://medicine.iu.edu/biostatistics/news-events/statistical-methods-in-imaging-conference">SMI 2024 <span aria-hidden="true">↗</span></a></dt><dd>Indiana University School of Medicine<span>Indianapolis, IN</span></dd></div>
+    <div><dt><a href="https://www.sph.umn.edu/events-calendar/statistical-methods-in-imaging-2023/">SMI 2023 <span aria-hidden="true">↗</span></a></dt><dd>University of Minnesota<span>Minneapolis, MN</span></dd></div>
+    <div><dt><a href="https://www.vumc.org/biostatistics/smi/">SMI 2022 <span aria-hidden="true">↗</span></a></dt><dd>Vanderbilt University<span>Nashville, TN</span></dd></div>
+    <div><dt><a href="https://scholarblogs.emory.edu/smi2021/">SMI 2021 <span aria-hidden="true">↗</span></a></dt><dd>Emory University<span>Atlanta, GA</span></dd></div>
+    <div><dt><a href="https://sites.uci.edu/smi2019/">SMI 2019 <span aria-hidden="true">↗</span></a></dt><dd>University of California, Irvine<span>Irvine, CA</span></dd></div>
+    <div><dt><a href="https://smi2018.netlify.app/">SMI 2018 <span aria-hidden="true">↗</span></a></dt><dd>University of Pennsylvania<span>Philadelphia, PA</span></dd></div>
+    <div><dt><a href="https://www.eventbrite.com/e/statistical-methods-in-imaging-conference-registration-29081426329/">SMI 2017 <span aria-hidden="true">↗</span></a></dt><dd>University of Pittsburgh<span>Pittsburgh, PA</span></dd></div>
+    <div><dt>SMI 2016</dt><dd>University of Colorado<span>Boulder, CO</span></dd></div>
+    <div><dt>SMI 2015</dt><dd>University of Michigan<span>Ann Arbor, MI</span></dd></div>
+  </dl>
+  <nav class="si-about-related" aria-label="Meeting locations">
+    <a href="{{ '/smimap/map.html' | relative_url }}">Explore the SMI Footprints map <span aria-hidden="true">→</span></a>
+  </nav>
+</section>
 
 <figure>
-<img src = "https://statsinimaging.github.io/assets/SMI2019-groupphoto.jpeg" width = "720" height = "225.6" alt = "Group photo taken at SMI 2019 at UC Irvine">
-<figcaption>Group photo taken at SMI 2019 at UC Irvine</figcaption>
+  <img src="{{ '/assets/SMI2019-groupphoto.jpeg' | relative_url }}" alt="SMI 2019 participants gathered for a group photo" loading="lazy">
+  <figcaption>SMI 2019 at the University of California, Irvine</figcaption>
 </figure>
