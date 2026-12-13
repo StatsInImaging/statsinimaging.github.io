@@ -1,0 +1,9 @@
+.si-section-links { color: #566476; font-size: 14px; line-height: 1.65; }
+.si-section-links h2 { font-size: 18px; font-weight: 600; line-height: 1.4; margin: 0 0 6px; }
+.si-section-links h2:not(:first-child) { margin-top: 24px; padding-top: 24px; border-top: 1px solid #dce5ec; }
+.si-section-links p { margin: 0 0 6px; }
+.si-section-links a, .si-section-links a:visited { color: #176579; }
+.si-section-links h2 a, .si-section-links h2 a:visited { color: #101d30; }
+.si-section-links h2 span { color: #176579; margin-left: 4px; }
+.si-section-links > a { text-decoration: underline; text-underline-offset: 3px; }
+.si-section-links a:focus-visible { outline: 3px solid #28a5b5; outline-offset: 4px; }

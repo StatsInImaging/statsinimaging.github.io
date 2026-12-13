@@ -1,23 +1,24 @@
 ---
 layout: page
-title: "JSM Student Paper Competitions"
+title: JSM Student Paper Competition Archive
 permalink: /jsm_competitions_all/
 ---
-{% include student_paper_competition_table.html requested_year=2026 requested_conference="JSM" %}
 
-{% include student_paper_competition_table.html requested_year=2024 requested_conference="JSM" %}
+<link rel="stylesheet" href="{{ '/assets/css/about-si.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/jsm-awards.css' | relative_url }}">
 
-{% include student_paper_competition_table.html requested_year=2023 requested_conference="JSM" %}
+{% assign award_years = "2026|2024|2023|2022|2021|2019|2018|2017|2016" | split: "|" %}
+<nav class="si-about-related si-jsm-years" aria-label="Jump to award year">
+  {% for year_text in award_years %}
+  <a href="#jsm-{{ year_text }}">{{ year_text }}</a>
+  {% endfor %}
+</nav>
 
-{% include student_paper_competition_table.html requested_year=2022 requested_conference="JSM" %}
+{% for year_text in award_years %}
+  {% assign award_year = year_text | plus: 0 %}
+  {% include jsm_awards.html year=award_year %}
+{% endfor %}
 
-{% include student_paper_competition_table.html requested_year=2021 requested_conference="JSM" %}
-
-{% include student_paper_competition_table.html requested_year=2019 requested_conference="JSM" %}
-
-{% include student_paper_competition_table.html requested_year=2018 requested_conference="JSM" %}
-
-{% include student_paper_competition_table.html requested_year=2017 requested_conference="JSM" %}
-
-{% include student_paper_competition_table.html requested_year=2016 requested_conference="JSM" %}
-
+<nav class="si-about-related" aria-label="JSM awards">
+  <a href="{{ '/jsm_competitions/' | relative_url }}">← JSM Student Paper Competition</a>
+</nav>

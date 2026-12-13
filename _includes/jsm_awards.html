@@ -1,0 +1,21 @@
+{% assign recipients = site.data.student_paper_competitions | where: "Conference", "JSM" | where: "Year", include.year %}
+{% assign distinctions = "Co-Winner|Winner|Runner-Up" | split: "|" %}
+<section class="si-about-panel si-jsm-awards" id="jsm-{{ include.year }}" aria-labelledby="jsm-heading-{{ include.year }}">
+  <h2 id="jsm-heading-{{ include.year }}">{{ include.year }} award recipients</h2>
+  {% for distinction in distinctions %}
+    {% assign group = recipients | where: "Type", distinction %}
+    {% for student in group %}
+    <article class="si-jsm-entry">
+      <header>
+        <h3>{{ student.Firstname | escape }} {{ student.Lastname | escape }}</h3>
+        <span class="si-about-eyebrow">{{ student.Type | escape }}</span>
+      </header>
+      <p class="si-jsm-affiliation">{{ student.Affil | escape }}</p>
+      <p class="si-jsm-title"><cite>{{ student.Title | strip | escape }}</cite></p>
+      {% if student.Advisor != blank %}
+      <p class="si-jsm-advisor"><strong>{% if student.Advisor contains " and " %}Advisors{% else %}Advisor{% endif %}</strong> · {{ student.Advisor | escape }}</p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  {% endfor %}
+</section>

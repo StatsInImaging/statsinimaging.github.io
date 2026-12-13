@@ -1,0 +1,11 @@
+.si-jsm-years { gap: 4px 20px; margin-bottom: 12px; }
+.si-jsm-years a { text-decoration: underline; text-underline-offset: 3px; }
+.si-jsm-awards { scroll-margin-top: 16px; }
+.si-jsm-entry { border-top: 1px solid #dce5ec; padding: 18px 0; overflow-wrap: anywhere; }
+.si-jsm-entry:last-child { padding-bottom: 0; }
+.si-jsm-entry header { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; }
+.si-jsm-entry h3 { margin: 0; font-size: 17px; line-height: 1.4; color: #101d30; }
+.si-jsm-entry .si-about-eyebrow { margin: 0; font-size: 11px; }
+.si-jsm-entry p { margin: 0; font-size: 13px; line-height: 1.6; color: #566476; }
+.si-jsm-entry .si-jsm-title { margin: 8px 0 4px; color: #263445; font-size: 15px; }
+.si-jsm-title cite { font-style: italic; }
