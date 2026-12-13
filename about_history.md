@@ -23,8 +23,8 @@ permalink: /about_history/
     <div><dt>Program Chair-Elect</dt><dd>Hernando Ombao<span>Brown University</span></dd></div>
     <div><dt>Publications Liaison</dt><dd>Ranjan Maitra<span>Iowa State University</span></dd></div>
     <div><dt>Council of Sections Representative</dt><dd>Kary Myers<span>Los Alamos National Laboratory</span></dd></div>
-    <div><dt>Founding officer</dt><dd>Thomas Nichols</dd></div>
   </dl>
+  <p class="si-about-acknowledgment">Thomas Nichols (University of Warwick) also contributed to the establishment of the Section.</p>
 </section>
 
 <nav class="si-about-related" aria-label="Explore the section">

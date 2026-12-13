@@ -34,7 +34,7 @@ permalink: /about_workinggroups/
     <li>Dayu Sun</li>
     <li>Ying Guo</li>
   </ul>
-  <p class="si-about-acknowledgment">The section thanks <strong>Joseph Lukemire</strong> for consulting on the website and <strong>Daniel Spencer</strong> for contributing during its early development.</p>
+  <p class="si-about-acknowledgment">The section thanks <strong>Daniel Spencer</strong> for contributing during its early development.</p>
 </section>
 
 <nav class="si-about-related" aria-label="Explore the section">
