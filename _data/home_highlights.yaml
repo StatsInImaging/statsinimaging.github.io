@@ -21,7 +21,8 @@
       text: Poster abstracts
     - label: March 15, 2027
       text: Student papers
-  note: Conference website coming soon.
+  link_label: Visit the SMI 2027 conference website
+  link_url: https://waterism211.github.io/smi-2027/
 
 - id: jsm-2027
   category: Student awards · Applications closed
