@@ -2,7 +2,18 @@
 .si-highlights-header { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; margin-bottom: 14px; }
 .si-highlights-header h2 { margin: 0; color: #101d30; font-size: 20px; font-weight: 600; line-height: 1.4; }
 .si-highlights-header a, .si-highlights-header a:visited { flex-shrink: 0; color: #176579; font-size: 13px; font-weight: 600; }
-.si-highlight-window { border: 1px solid #d5e4eb; border-top: 3px solid #39bcc9; border-radius: 8px; background: linear-gradient(115deg, #eef6f9, #f8fbfc); overflow: hidden; }
+/* Soft contour lines suggest imaging slices while keeping text clear. */
+.si-highlight-window {
+  border: 1px solid #cadfe8;
+  border-top: 3px solid #39bcc9;
+  border-radius: 8px;
+  background-color: #edf6f8;
+  background-image:
+    linear-gradient(90deg, rgba(247, 251, 253, .97), rgba(247, 251, 253, .88) 52%, rgba(247, 251, 253, .28)),
+    repeating-radial-gradient(circle at 110% 8%, transparent 0, transparent 34px, rgba(30, 128, 154, .17) 35px, rgba(30, 128, 154, .17) 36px, transparent 37px, transparent 70px),
+    radial-gradient(ellipse at 100% 100%, #bce7e9, #dcebf6 48%, #f3f8fb);
+  overflow: hidden;
+}
 .si-highlight-slide { padding: 28px 30px; }
 .si-highlight-slide + .si-highlight-slide { border-top: 1px solid #d5e4eb; }
 .si-highlights.is-enhanced .si-highlight-window { display: grid; }
@@ -36,3 +47,5 @@
   .si-highlight-controls { flex-wrap: wrap; gap: 6px; }
   .si-highlight-controls button { min-width: 36px; }
 }
+
+.home > h2 { margin-top: 28px; color: #101d30; font-size: 22px; font-weight: 600; line-height: 1.35; }
